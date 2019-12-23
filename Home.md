@@ -1,1 +1,1 @@
-Welcome to the thecodewell.net wiki!
+Welcome to the thecodewell.net wiki.
